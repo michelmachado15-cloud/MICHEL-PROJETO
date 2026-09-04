@@ -1,22 +1,238 @@
-<h1>Meu blog tech</h1>
-
-<p>Vou compartilhar conhecimentos sobre tecnologia e programação</p>
-!DOCTYPE html>
-
+<!DOCTYPE html>
 <html lang="pt-br">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Document</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌍 Projeto Terra | Blog</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: #0a1a2f;
+            color: #e8f4f8;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0d47a1, #1565c0, #0288d1);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 4px solid #00e676;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            color: #ffffff;
+            margin-bottom: 8px;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #b3e5fc;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        nav {
+            background: #0d2137;
+            padding: 14px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #1e3a5f;
+        }
+
+        nav a {
+            color: #90caf9;
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #00e676;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .post {
+            background: #12263a;
+            border-radius: 16px;
+            overflow: hidden;
+            margin-bottom: 40px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+            border: 1px solid #1e3a5f;
+            transition: transform 0.3s;
+        }
+
+        .post:hover {
+            transform: translateY(-6px);
+        }
+
+        .post img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .post-content {
+            padding: 28px;
+        }
+
+        .post-content h2 {
+            color: #00e676;
+            font-size: 1.7rem;
+            margin-bottom: 12px;
+        }
+
+        .post-content .data {
+            color: #81d4fa;
+            font-size: 0.9rem;
+            margin-bottom: 16px;
+            display: block;
+        }
+
+        .post-content p {
+            color: #cfd8dc;
+            margin-bottom: 16px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #00c853;
+            color: #003300;
+            padding: 10px 22px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #00e676;
+        }
+
+        footer {
+            background: #061018;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+            border-top: 1px solid #1e3a5f;
+            color: #78909c;
+        }
+
+        footer strong {
+            color: #00e676;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            .post img {
+                height: 220px;
+            }
+            nav a {
+                margin: 0 10px;
+                font-size: 0.95rem;
+            }
+        }
+    </style>
 </head>
+<body>
 
-<header>
-<h1>Meu blog tech</h1>
-<p>Vou compartilhar conhecimentos sobre tecnologia e programação</p>
-</header>
+    <header>
+        <h1>🌍 Projeto Terra</h1>
+        <p>Explorando, protegendo e celebrando o nosso planeta azul</p>
+    </header>
 
-<main>
-<h2>Meu primeiro post</h2>
-<p>Por: Marcelo Paludetto</p>
-<p>Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de programação e curiosidades da área de tecnologia.</p>
-</main>
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#posts">Posts</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <div class="container" id="inicio">
+
+        <!-- POST 1 -->
+        <article class="post" id="posts">
+            <img src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?auto=format&fit=crop&w=900&q=80" alt="Planeta Terra vista do espaço">
+            <div class="post-content">
+                <h2>O nosso planeta em 2026</h2>
+                <span class="data">04 de setembro de 2026</span>
+                <p>
+                    A Terra continua sendo o único lar que conhecemos. Neste post vamos falar sobre as principais mudanças climáticas observadas nos últimos anos e o que podemos fazer para proteger o planeta.
+                </p>
+                <p>
+                    Desde o aumento da temperatura média global até o derretimento acelerado das calotas polares, os sinais estão cada vez mais claros. O Projeto Terra nasceu para conscientizar e mostrar soluções reais.
+                </p>
+                <a href="#" class="btn">Ler mais →</a>
+            </div>
+        </article>
+
+        <!-- POST 2 -->
+        <article class="post">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=900&q=80" alt="Floresta verde vista de cima">
+            <div class="post-content">
+                <h2>Florestas: o pulmão do planeta</h2>
+                <span class="data">28 de agosto de 2026</span>
+                <p>
+                    As florestas tropicais são responsáveis por grande parte do oxigênio que respiramos e pela regulação do clima mundial. Preservar a Amazônia e outras grandes florestas é uma das prioridades do Projeto Terra.
+                </p>
+                <p>
+                    Neste artigo você vai conhecer iniciativas de reflorestamento que já estão dando resultados impressionantes em vários países.
+                </p>
+                <a href="#" class="btn">Ler mais →</a>
+            </div>
+        </article>
+
+        <!-- POST 3 -->
+        <article class="post">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80" alt="Tecnologia e o planeta Terra">
+            <div class="post-content">
+                <h2>Tecnologia a serviço da Terra</h2>
+                <span class="data">15 de agosto de 2026</span>
+                <p>
+                    Satélites, inteligência artificial e sensores estão revolucionando a forma como monitoramos o meio ambiente. O Projeto Terra usa tecnologia de ponta para acompanhar desmatamento, poluição e mudanças climáticas em tempo real.
+                </p>
+                <a href="#" class="btn">Ler mais →</a>
+            </div>
+        </article>
+
+        <!-- SOBRE -->
+        <article class="post" id="sobre">
+            <div class="post-content">
+                <h2>Sobre o Projeto Terra</h2>
+                <p>
+                    O <strong>Projeto Terra</strong> é uma iniciativa independente criada para compartilhar conhecimento, dados e histórias sobre o nosso planeta. Aqui você encontra artigos sobre meio ambiente, sustentabilidade, tecnologia verde e ações que qualquer pessoa pode tomar.
+                </p>
+                <p>
+                    Nosso objetivo é simples: ajudar as pessoas a entenderem melhor a Terra e a se tornarem agentes de mudança positiva.
+                </p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer id="contato">
+        <p>Feito com 💚 pelo <strong>Projeto Terra</strong></p>
+        <p style="margin-top: 8px; font-size: 0.9rem;">© 2026 – Todos os direitos reservados</p>
+    </footer>
+
+</body>
+</html>
